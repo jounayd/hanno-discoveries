@@ -3,18 +3,21 @@
 <title>Hanno discoveries</title>
 <style>
 body{font:16px/1.55 system-ui,sans-serif;max-width:760px;margin:2.5rem auto;padding:0 1.2rem;color:#1d1d1f}
-h1{font-size:1.7rem;margin-bottom:.3rem} .notice{color:#555;font-size:.92rem}
-article{border-top:1px solid #ddd;padding:1.1rem 0} h2{font-size:1.15rem;margin:0}
+h1{font-size:1.7rem;margin-bottom:.3rem} h2{font-size:1.15rem;margin:1.6rem 0 .4rem} .notice{color:#555;font-size:.92rem}
+article{border-top:1px solid #ddd;padding:1.1rem 0} article h2{margin:0}
 .meta{color:#666;font-size:.88rem;margin:.2rem 0 .6rem} a{color:#0b57d0}
 details{font-size:.93rem;color:#333} summary{cursor:pointer}
-@media (prefers-color-scheme:dark){body{background:#161616;color:#e8e8e8} .notice,.meta,details{color:#aaa} a{color:#8ab4f8} article{border-color:#333}}
+pre{background:#f5f5f7;padding:.8rem 1rem;overflow-x:auto;font-size:.82rem;line-height:1.45;border-radius:6px}
+code{font-family:ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){body{background:#161616;color:#e8e8e8} .notice,.meta,details{color:#aaa}
+a{color:#8ab4f8} article{border-color:#333} pre{background:#222}}
 </style></head><body>
 <h1>Hanno discoveries</h1>
 <p class="notice">Found by an AI excavator running in Hanno, an open-source framework for mining mathematical knowledge. Each proof below is checked by Lean 4 with Mathlib, and uses only Lean&#x27;s standard axioms unless said otherwise. Whether a result is new was judged by automated literature and web searches: that verdict can be wrong, and the notes say what it rests on.</p>
-<article><h2><a href="A362293/README.md">A362293</a></h2>
+<article><h2><a href="A362293/">A362293</a></h2>
 <p class="meta">No earlier proof found · proved 2026-12-24 · claude-code</p>
 <p>Let a(n) = n!·[x^n] exp(L(x)) with L(x) = Σ_{m≥0} (1/3)(m+1/3)^{m−1} x^{3m+1}/m!, that is L(x) = (−W(−x³))^{1/3} with W the Lambert W function (OEIS A362293: a(0..9) = 1, 1, 1, 1, 9, 41, 121, 2241, 18481, 91729). Conjecture (P. Bala, 2023): for every integer k ≥ 1, the sequence a(n) mod k is eventually periodic, that is, there are N ≥ 0 and T ≥ 1 with a(n + T) ≡ a(n) (mod k) for all n ≥ N.</p>
 <details><summary>Is it new?</summary><p><b>Statement: not found.</b> OEIS A362293 only records the statement as an observation by Bala (2023), and no proof turned up. It is however a short corollary of a known theorem: Lagrange inversion gives a(n) = (n-1)![x^(n-1)] exp(x + n x^3/3), and Kallat&#x27;s shift congruence (arXiv:2610.15849, Theorem 1) applies with weights w1=1, w3=n. The paper&#x27;s parts I read do not draw this corollary, and its Lagrange family (Theorem 54) needs an integral F, whereas here F = exp(x^3/3). I did not read its supplementary catalogue or the 2026 Zenodo collections of OEIS proofs.</p>
 <p><b>Method: likely known.</b> The key step A(N+k) = A(k)A(N) mod k, by induction on the recurrence, is the case w1=1, w3=t of Kallat&#x27;s Theorem 1, which that paper also proves by the recurrence. The rest is standard: Abel&#x27;s convolution identity in place of Lagrange inversion, dependence on t mod k, and pigeonhole on powers. I found no source combining these steps for a diagonal weight t=n.</p><p><b>Method: likely known.</b> This is the same argument as proof 94e30e5f; only the computation of L^i is packaged as a separate lemma. Its key shift congruence mod k is a special case of Kallat&#x27;s Theorem 1, also proved there by the recurrence, and Abel&#x27;s identity and pigeonhole on powers are standard. I found no source combining these steps for a diagonal weight t=n.</p></details>
-<p><a href="A362293/Proof.lean">Lean proof</a></p></article>
+<p><a href="A362293/">Read more</a> · <a href="A362293/Proof.lean">Lean proof</a></p></article>
 </body></html>
