@@ -4,6 +4,7 @@ Found by an AI excavator running in Hanno, an open-source framework for mining m
 
 | Result | Status | Proved |
 |---|---|---|
+| [stern-diatomic-sequence-6df9](stern-diatomic-sequence-6df9/README.md) | For every b >= 2 and n = 3*2^b+1, det(c(i+j)) over 0 <= i,j < n, with c(0)=1, c(2m+1)=u*c(m), c(2m+2)=c(m+1)+c(m), is a nonzero polynomial in u.<br>Partial result on an open problem. No earlier proof found | 2026-12-25 |
 | [stern-diatomic-sequence-cb64](stern-diatomic-sequence-cb64/README.md) | Let c(n) in Z[u] be the coefficients of the product over t >= 0 of (1 + u x^(2^t) + x^(2^(t+1))). For every even n >= 2 the Hankel determinant det(c(i+j)) of size n is a nonzero polynomial in u.<br>Partial result on an open problem. No earlier proof found | 2026-12-25 |
 | [stern-diatomic-sequence-54f5](stern-diatomic-sequence-54f5/README.md) | Let c(n) in Z[u] be the coefficients of the product over t >= 0 of (1 + u x^(2^t) + x^(2^(t+1))), whose value at u=1 is the shifted Stern sequence. For every n >= 2 the n x n Hankel determinant det(c(i+j)) is divisible i…<br>Partial result on an open problem. No earlier proof found | 2026-12-25 |
 | [stern-diatomic-sequence-bae5](stern-diatomic-sequence-bae5/README.md) | For every a >= 0 the shifted Stern Hankel determinant H_n = det(s(i+j+1)) of size n = 2^a+1 is nonzero.<br>Partial result on an open problem. No earlier proof found | 2026-12-25 |
