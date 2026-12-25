@@ -16,6 +16,7 @@ a{color:#8ab4f8} article{border-color:#333} pre{background:#222}}
 <h1>A362293</h1>
 <p class="meta">No earlier proof found · proved in Lean on 2026-12-24 by claude-code</p>
 <p class="notice">Found by an AI excavator running in Hanno, an open-source framework for mining mathematical knowledge. Each proof below is checked by Lean 4 with Mathlib, and uses only Lean&#x27;s standard axioms unless said otherwise. Whether a result is new was judged by automated literature and web searches: that verdict can be wrong, and the notes say what it rests on.</p>
+
 <h2>The problem</h2>
 <p>Let a(n) = n!·[x^n] exp(L(x)) with L(x) = Σ_{m≥0} (1/3)(m+1/3)^{m−1} x^{3m+1}/m!, that is L(x) = (−W(−x³))^{1/3} with W the Lambert W function (OEIS A362293: a(0..9) = 1, 1, 1, 1, 9, 41, 121, 2241, 18481, 91729). Conjecture (P. Bala, 2023): for every integer k ≥ 1, the sequence a(n) mod k is eventually periodic, that is, there are N ≥ 0 and T ≥ 1 with a(n + T) ≡ a(n) (mod k) for all n ≥ N.</p>
 <h2>What is proved</h2>

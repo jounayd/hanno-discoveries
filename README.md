@@ -4,4 +4,8 @@ Found by an AI excavator running in Hanno, an open-source framework for mining m
 
 | Result | Status | Proved |
 |---|---|---|
+| [stern-diatomic-sequence-54f5](stern-diatomic-sequence-54f5/README.md) | Let c(n) in Z[u] be the coefficients of the product over t >= 0 of (1 + u x^(2^t) + x^(2^(t+1))), whose value at u=1 is the shifted Stern sequence. For every n >= 2 the n x n Hankel determinant det(c(i+j)) is divisible i…<br>Partial result on an open problem. No earlier proof found | 2026-12-25 |
+| [stern-diatomic-sequence-bae5](stern-diatomic-sequence-bae5/README.md) | For every a >= 0 the shifted Stern Hankel determinant H_n = det(s(i+j+1)) of size n = 2^a+1 is nonzero.<br>Partial result on an open problem. No earlier proof found | 2026-12-25 |
+| [stern-diatomic-sequence-daa2](stern-diatomic-sequence-daa2/README.md) | For every a >= 0 the shifted Stern Hankel determinant H_n = det(s(i+j+1)) of size n = 3*2^a is nonzero.<br>Partial result on an open problem. No earlier proof found | 2026-12-25 |
+| [stern-diatomic-sequence-ac36](stern-diatomic-sequence-ac36/README.md) | For every k >= 1, either the shifted Stern Hankel determinants H_{4k} and H_{4k+1} are both nonzero, or H_{8k} and H_{8k+1} are both nonzero.<br>Partial result on an open problem. No earlier proof found | 2026-12-24 |
 | [A362293](A362293/README.md) | No earlier proof found | 2026-12-24 |
