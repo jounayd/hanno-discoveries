@@ -14,7 +14,10 @@ a{color:#8ab4f8} article{border-color:#333} pre{background:#222}}
 </style></head><body>
 <h1>Hanno discoveries</h1>
 <p class="notice">Found by an AI excavator running in Hanno, an open-source framework for mining mathematical knowledge. Each proof below is checked by Lean 4 with Mathlib, and uses only Lean&#x27;s standard axioms unless said otherwise. Whether a result is new was judged by automated literature and web searches: that verdict can be wrong, and the notes say what it rests on.</p>
-<article><h2><a href="stern-diatomic-sequence-1501/">stern-diatomic-sequence-1501</a></h2>
+<article><h2><a href="stern-diatomic-sequence-rule16/">stern-diatomic-sequence-rule16</a></h2>
+<p class="meta">Partial result on an open problem. No earlier proof found · proved 2026-12-26 · rule found by Hanno's agents, proof finished by hand by Claude with the user</p>
+<p>An explicit rule b(K) in {0,1}, computed from the binary digits of K, such that b(K)=1 implies that the shifted Stern Hankel determinants H_n = det(s(i+j+1)) are nonzero for n=4K and n=4K+1. First K: 2, 5, 6, 8, 11, 14, 18, 19, 20, 24.</p>
+<p><a href="stern-diatomic-sequence-rule16/">Read more</a> · <a href="stern-diatomic-sequence-rule16/Proof.lean">Lean proof</a></p></article><article><h2><a href="stern-diatomic-sequence-1501/">stern-diatomic-sequence-1501</a></h2>
 <p class="meta">Partial result on an open problem. No earlier proof found · proved 2026-12-26 · claude-code</p>
 <p>For M=2^b, b&gt;=2, 1&lt;=r and 4r&lt;=M, the Hankel determinant det(c(i+j)) of size n=3M+r is a nonzero polynomial in u, where c(0)=1, c(2m+1)=u*c(m), c(2m+2)=c(m+1)+c(m).</p>
 <details><summary>Is it new?</summary><p><b>Statement: not found.</b> The c(n) are the shifted Stern polynomials B_{n+1}(u), and the finding is that det(B_{i+j+1}(u)) of order 3·2^b+r, for 1≤r≤2^b/4, is a nonzero polynomial. Setting u=1 gives Han&#x27;s shifted Stern determinants. Han 2016, Prop. 1.4, quoted in arXiv:2612.26228, makes them nonzero for n≡2,3 mod 4, so the cases r≡2,3 mod 4 are implied by known results. The cases r≡0,1 mod 4 fall under Han&#x27;s open Conjecture 5.1, and I found no source proving them, nor the polynomial statement itself.</p>

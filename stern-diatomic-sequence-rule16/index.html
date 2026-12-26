@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>stern-diatomic-sequence-rule16 · Hanno discoveries</title>
+<style>
+body{font:16px/1.55 system-ui,sans-serif;max-width:760px;margin:2.5rem auto;padding:0 1.2rem;color:#1d1d1f}
+h1{font-size:1.7rem;margin-bottom:.3rem} h2{font-size:1.15rem;margin:1.6rem 0 .4rem} .notice{color:#555;font-size:.92rem}
+article{border-top:1px solid #ddd;padding:1.1rem 0} article h2{margin:0}
+.meta{color:#666;font-size:.88rem;margin:.2rem 0 .6rem} a{color:#0b57d0}
+details{font-size:.93rem;color:#333} summary{cursor:pointer}
+pre{background:#f5f5f7;padding:.8rem 1rem;overflow-x:auto;font-size:.82rem;line-height:1.45;border-radius:6px}
+code{font-family:ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){body{background:#161616;color:#e8e8e8} .notice,.meta,details{color:#aaa}
+a{color:#8ab4f8} article{border-color:#333} pre{background:#222}}
+</style></head><body>
+<p><a href="../">← All discoveries</a></p>
+<h1>Stern&#x27;s shifted Hankel determinants: an automatic set of sizes where they are nonzero</h1>
+<p><b>Partial result. Han&#x27;s Conjecture 5.1 (arXiv:2612.26228) is still open.</b></p>
+<p>Let s(0)=0, s(1)=1, s(2n)=s(n), s(2n+1)=s(n)+s(n+1), and H_n = det(s(i+j+1)), 0 &lt;= i,j &lt; n.</p>
+<h2>What is proved</h2>
+<p>Define b on K &gt;= 1 by b(1)=0 and<br>b(2k)=1-b(k), b(16k+1)=b(k) (k &gt;= 1); b(16k+9)=b(2k+1), b(16k+3)=b(4k+1), b(16k+11)=1-b(4k+3), b(16k+5)=1-b(4k+1),<br>b(16k+13)=b(4k+3), b(16k+7)=b(2k+1), b(32k+15)=b(2k+1), b(32k+31)=1-b(16k+15) (k &gt;= 0).</p>
+<p>If b(K)=1, then H_{4K} and H_{4K+1} are both nonzero. First K: 2, 5, 6, 8, 11, 14, 18, 19, 20, 24, 26, 27, 30, ... <code>rule_exists</code> shows that such a b exists. Since b(2k)=1-b(k), exactly one of K and 2K has b=1. Measured, not proved: about half of all K have b=1 (0.4996 below 2^20).</p>
+<h2>How</h2>
+<p>With power series over F_2, b(K)=1 iff one coefficient of (a power) x (a fixed series) is 0. Halving K acts on that series by two linear maps, and the series generates a 17-dimensional space closed under both. Eleven of the 17 give 0 for every K, and the rules follow.</p>
+<h2>Who did what</h2>
+<p>Hanno&#x27;s AI agents proved the criterion linking that coefficient to the determinants, found the rule by measurement, and found that the system closes. Claude, working by hand with the user outside a Hanno run, computed the exact system and finished the Lean proof.</p>
+<h2>Checks</h2>
+<p>Lean 4 with Mathlib (versions in this folder&#x27;s parent) accepts <a href="Proof.lean">Proof.lean</a>; the theorems are <code>finding</code> and <code>rule_exists</code>. Both use only Lean&#x27;s standard axioms: propext, Classical.choice, Quot.sound. For all 103 such K &lt;= 221, both determinants were also computed separately and are nonzero.</p>
+<h2>Is it new?</h2>
+<p>Searches of arXiv, GitHub and the web on 2026-12-26 found the conjecture but no proof of this statement. They can miss things. The approach is related to Han&#x27;s lifting method (arXiv:1406.1593, arXiv:2612.26228) and to work on automatic Hankel determinants (arXiv:1806.05864).</p>
+<h2>Check it yourself</h2>
+<p>Put <code>Proof.lean</code> in a Lean project with <code>lean-toolchain</code>, <code>lakefile.toml</code> and <code>lake-manifest.json</code> from the parent folder, then run:</p>
+<pre><code>lake exe cache get
+lake env lean Proof.lean</code></pre>
+<p>Add <code>#print axioms finding</code> at the end to see the axioms it rests on.</p>
+<h2>The Lean proof</h2>
+<p><a href="Proof.lean" download>Download Proof.lean</a></p>
+</body></html>
