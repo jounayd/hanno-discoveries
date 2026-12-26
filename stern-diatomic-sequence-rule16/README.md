@@ -25,9 +25,10 @@ system closes. Claude, working by hand with the user outside a Hanno run, comput
 Lean 4 with Mathlib (versions in this folder's parent) accepts [Proof.lean](Proof.lean); the theorems are `finding` and `rule_exists`.
 Both use only Lean's standard axioms: propext, Classical.choice, Quot.sound. For all 103 such K <= 221, both determinants were also
 computed separately and are nonzero.
+A fresh AI reviewer, given only these words and the Lean statement, judged the statement faithful to them (Hanno run of 2026-12-26).
 
 ## Is it new?
-Searches of arXiv, GitHub and the web on 2026-12-26 found the conjecture but no proof of this statement. They can miss things.
+Searches of arXiv, GitHub and the web on 2026-12-26 found the conjecture but no proof of this statement. A second, independent literature check by a Hanno librarian agent later that day also found no earlier proof. They can miss things.
 The approach is related to Han's lifting method (arXiv:1406.1593, arXiv:2612.26228) and to work on automatic Hankel determinants (arXiv:1806.05864).
 
 ## Check it yourself
